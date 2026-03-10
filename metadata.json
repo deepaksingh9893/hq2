@@ -1,0 +1,5 @@
+{
+  "name": "HQ1 Platform Dashboard",
+  "description": "A presentation dashboard showcasing the HQ1 Platform architecture, monitoring, application stack, and qsTACL demo.",
+  "requestFramePermissions": []
+}
